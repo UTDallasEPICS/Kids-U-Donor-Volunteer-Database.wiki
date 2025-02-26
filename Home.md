@@ -1,0 +1,58 @@
+# Introduction 
+
+Welcome to the Kids-U (Kids-University) Wiki.
+
+This project aims to develop a database system with a web application containing various modules such as donations, grants, constituents, volunteer management, event management, and reports, along with dedicated features for campaigning and marketing through email communication.
+
+# Roles 
+
+These are the roles of the users of this website with their appointed ability of use:
+
+***General Administrative Dashboard***  
+
+* Administrators need to be able create an account 
+
+* Administrators need to be able to log in to access the dashboard 
+
+* After an administrator logs in, they shall be able to view several dashboards throughout the system that automatically provides visual graphics of the stored data 
+
+  * Examples include: viewing donors and dollar distribution, viewing the giving broken up by affiliation, viewing progress of campaigns, viewing top donors, etc. 
+
+* Creates a task list designed to help notify administration of added information that needs attention 
+
+  * Can also set up reminders to contact donors  
+
+  * Can assign tasks to yourself or other users  
+
+  * If any outstanding tasks exist, those will show up until marked as complete. 
+
+* From Constituents Module:
+
+
+
+
+***Volunteers Module***
+
+* Event Registration 
+
+  * Single time or reoccurring 
+
+  * Sign up type (Individual, Group, Group Member) 
+
+  * Customizable Volunteer data registration pages, includes Name, Email, Address, Emergency contact, Agreement to media use/background check, Training completion, age 
+
+  * Includes a custom volunteer waiver  
+
+* Volunteer registration pages 
+
+  * A calendar view so volunteers can see all upcoming opportunities 
+
+  * Form pages to collect information listed above. 
+
+* Volunteer attendance 
+
+  * Generates QR codes/links that can be used on-site to confirm attendance 
+
+  * Check-in page that allows volunteers to tell their name and have it recorded 
+
+  * Manually log attendance hours/people 
