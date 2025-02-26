@@ -69,3 +69,11 @@ These are the roles of the users of this website with their appointed ability of
   * Check-in page that allows volunteers to tell their name and have it recorded 
 
   * Manually log attendance hours/people 
+
+# About the Wiki
+
+This wiki can be used in order to find and understand all the documentation that has to do with this project which includes specific components for the database and the understanding of those components and the project as a whole. It is appreciated and very much encouraged for those in this project who seek fit to add and/or edit any part of this wiki to further improve the comprehensibility of it and the scope of the project. 
+
+# Additional Information
+
+If you are here for the first time be sure to follow the README.md file from the project in order to be able to build, run, and then work on this project. Be sure to check with your mentor that you are able to add to the project board because repo access doesn't automatically mean project board write permission. 
