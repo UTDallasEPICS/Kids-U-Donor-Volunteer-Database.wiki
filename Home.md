@@ -28,6 +28,19 @@ These are the roles of the users of this website with their appointed ability of
 
 * From Constituents Module:
 
+  * Admins need be able to add information to constituents’ profile 
+
+  * Admins need be able to edit and update information in constituents’ profile 
+
+  * Admins need to be able to search through the record of constituents 
+
+* Regarding Emails/Marketing: 
+  * Admins need to be able to send documents to constituents  
+
+  * Admins need to be able to send out acknowledgement emails or letters to donors 
+  * Admins need to be able to add new campaigns 
+
+    *  Includes information such as campaign name, start and end dates, and goal amount 
 
 
 
