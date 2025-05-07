@@ -2,21 +2,19 @@
 
 Welcome to the Kids-U (Kids-University) Wiki.
 
-This project aims to develop a database system with a web application containing various modules such as donations, grants, constituents, volunteer management, event management, and reports, along with dedicated features for campaigning and marketing through email communication.
+This project aims to develop a database system with a web application containing various modules such as donations, grants, donors, grantors, volunteer management, and event management along with dedicated features for campaigning and marketing through email communication.
 
 # Roles 
 
 These are the roles of the users of this website with their appointed ability of use:
 
+## Admin
+
 ***General Administrative Dashboard***  
-
-* Administrators need to be able create an account 
-
-* Administrators need to be able to log in to access the dashboard 
 
 * After an administrator logs in, they shall be able to view several dashboards throughout the system that automatically provides visual graphics of the stored data 
 
-  * Examples include: viewing donors and dollar distribution, viewing the giving broken up by affiliation, viewing progress of campaigns, viewing top donors, etc. 
+  * Examples include: viewing average donation amount, viewing campaign performance, viewing progress of fundraisers, viewing top donors, etc. 
 
 * Creates a task list designed to help notify administration of added information that needs attention 
 
@@ -26,15 +24,16 @@ These are the roles of the users of this website with their appointed ability of
 
   * If any outstanding tasks exist, those will show up until marked as complete. 
 
-* From Constituents Module:
+***From the Donations, Donors, Grants, Grantors, Volunteers, Orientations, Events, Registrations, and Applications Pages:***
 
-  * Admins need be able to add information to constituents’ profile 
+* Admins must be able to add related information to each record (e.g., person, organization, or activity).
 
-  * Admins need be able to edit and update information in constituents’ profile 
+* Admins must be able to edit and update information within any record.
 
-  * Admins need to be able to search through the record of constituents 
+* Admins must be able to search and filter through all records efficiently.
 
-* Regarding Emails/Marketing: 
+***Regarding Emails/Marketing:*** 
+
   * Admins need to be able to send documents to constituents  
 
   * Admins need to be able to send out acknowledgement emails or letters to donors 
@@ -44,7 +43,7 @@ These are the roles of the users of this website with their appointed ability of
 
 
 
-***Volunteers Module***
+## Volunteer
 
 * Event Registration 
 
@@ -56,19 +55,17 @@ These are the roles of the users of this website with their appointed ability of
 
   * Includes a custom volunteer waiver  
 
-* Volunteer registration pages 
+* Check-in/out
 
-  * A calendar view so volunteers can see all upcoming opportunities 
+  * Allows volunteers to check in and check out of events either automatically with a button or manually by entering the time.
 
-  * Form pages to collect information listed above. 
+  * Displays feedback messages to the user, like check-in times or errors, for a better user experience.
 
-* Volunteer attendance 
+  * Fetches the current event from the server and tracks how many hours the volunteer worked.
 
-  * Generates QR codes/links that can be used on-site to confirm attendance 
+* Volunteer application
 
-  * Check-in page that allows volunteers to tell their name and have it recorded 
-
-  * Manually log attendance hours/people 
+  * Allows user to apply to be a volunteer
 
 # About the Wiki
 
